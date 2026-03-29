@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Agency OS</title>
+    <meta
+      name="description"
+      content="A professional operating system for running AI agent teams with roles, runbooks, prompts, and delivery discipline."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <div class="brand">AI Agency OS</div>
+        <nav>
+          <a href="#system">System</a>
+          <a href="#roles">Roles</a>
+          <a href="#runbooks">Runbooks</a>
+          <a href="#artifacts">Artifacts</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow">Professional project template</div>
+            <h1>Run AI agents like an actual agency — not a noisy group chat.</h1>
+            <p>
+              AI Agency OS is a lightweight operating system for shipping features with role clarity,
+              execution discipline, review gates, and handoff quality.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#artifacts">Explore artifacts</a>
+              <a class="button secondary" href="./docs/OPERATING-MANUAL.md">Read manual</a>
+            </div>
+            <ul class="hero-metrics">
+              <li><strong>7</strong><span>core roles</span></li>
+              <li><strong>4</strong><span>control gates</span></li>
+              <li><strong>5</strong><span>default runbooks</span></li>
+            </ul>
+          </div>
+          <div class="hero-card">
+            <div class="card-label">Default delivery pipeline</div>
+            <ol>
+              <li>Clarify brief</li>
+              <li>Scout codebase</li>
+              <li>Plan by workstream</li>
+              <li>Execute by ownership</li>
+              <li>Review and test</li>
+              <li>Ship clean</li>
+            </ol>
+          </div>
+        </section>
+
+        <section id="system" class="section">
+          <div class="section-head">
+            <span class="kicker">System</span>
+            <h2>Built for operators who want leverage, not chaos.</h2>
+          </div>
+          <div class="grid three">
+            <article class="panel">
+              <h3>Role separation</h3>
+              <p>One agent, one main responsibility. Planning, execution, review, and release stay separate.</p>
+            </article>
+            <article class="panel">
+              <h3>Verification gates</h3>
+              <p>Every feature passes scope, planning, review/test, and ship gates before it is considered done.</p>
+            </article>
+            <article class="panel">
+              <h3>Reusable prompts</h3>
+              <p>Prompt pack and runbooks make delegation repeatable instead of improvisational.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="roles" class="section alt">
+          <div class="section-head">
+            <span class="kicker">Roles</span>
+            <h2>Management hierarchy for agent work.</h2>
+          </div>
+          <div class="grid two roles">
+            <article class="panel role-card">
+              <h3>Operator</h3>
+              <p>Owns intake, scope clarity, team selection, sequencing, escalation, and final synthesis.</p>
+              <ul>
+                <li>Clarifies goals</li>
+                <li>Assigns workstreams</li>
+                <li>Blocks scope creep</li>
+              </ul>
+            </article>
+            <article class="panel role-card">
+              <h3>PM + Tech Lead</h3>
+              <p>Transform intent into an executable plan with modules, dependencies, and acceptance criteria.</p>
+              <ul>
+                <li>Spec and plan</li>
+                <li>Architecture decisions</li>
+                <li>Risk mapping</li>
+              </ul>
+            </article>
+            <article class="panel role-card">
+              <h3>Executors</h3>
+              <p>Frontend, backend, debug, research, or platform specialists work within clear ownership boundaries.</p>
+              <ul>
+                <li>Scoped execution</li>
+                <li>Status reporting</li>
+                <li>Evidence-based updates</li>
+              </ul>
+            </article>
+            <article class="panel role-card">
+              <h3>QA + Release</h3>
+              <p>Independent review, test evidence, clean commits, and professional handoff before PR.</p>
+              <ul>
+                <li>Review gates</li>
+                <li>Regression checks</li>
+                <li>PR readiness</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section id="runbooks" class="section">
+          <div class="section-head">
+            <span class="kicker">Runbooks</span>
+            <h2>Default team formations for common work.</h2>
+          </div>
+          <div class="grid two">
+            <article class="panel">
+              <h3>Feature Team</h3>
+              <p>Operator, PM, Tech Lead, Frontend, Backend, QA, Release.</p>
+            </article>
+            <article class="panel">
+              <h3>Bugfix Team</h3>
+              <p>Operator, Debug Specialist, Tech Lead, QA, Release.</p>
+            </article>
+            <article class="panel">
+              <h3>Refactor Team</h3>
+              <p>Operator, Tech Lead, Research, Executor, QA, Release.</p>
+            </article>
+            <article class="panel">
+              <h3>Sensitive Change Team</h3>
+              <p>Operator, Tech Lead, Backend, Security Reviewer, QA, Release.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="artifacts" class="section alt">
+          <div class="section-head">
+            <span class="kicker">Artifacts</span>
+            <h2>What ships with this project.</h2>
+          </div>
+          <div class="artifact-list">
+            <a class="artifact" href="./docs/ORG-CHART.md">
+              <strong>ORG-CHART.md</strong>
+              <span>Hierarchy, ownership, and decision boundaries.</span>
+            </a>
+            <a class="artifact" href="./docs/OPERATING-MANUAL.md">
+              <strong>OPERATING-MANUAL.md</strong>
+              <span>From intake to ship, with gates and escalation rules.</span>
+            </a>
+            <a class="artifact" href="./docs/PROMPT-PACK.md">
+              <strong>PROMPT-PACK.md</strong>
+              <span>Role-specific prompts for PM, Tech Lead, executors, QA, and Release.</span>
+            </a>
+            <a class="artifact" href="./docs/FEATURE-BRIEF-TEMPLATE.md">
+              <strong>FEATURE-BRIEF-TEMPLATE.md</strong>
+              <span>Brief format for owners and operators.</span>
+            </a>
+            <a class="artifact" href="./docs/RUNBOOKS.md">
+              <strong>RUNBOOKS.md</strong>
+              <span>Default operating formations for feature, bugfix, refactor, and sensitive changes.</span>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
